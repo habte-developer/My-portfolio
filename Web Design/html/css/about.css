@@ -1,0 +1,71 @@
+@media screen and (max-wdith: 768px) {
+  body {
+    background-color: red;
+  }
+  main.who-edu,
+  main.strength {
+    display: block;
+    float: none;
+    width: 100%;
+  }
+  .who-edu {
+    margin-bottom: 5%;
+  }
+  .goal {
+    width: 100%;
+    margin-top: 5%;
+  }
+}
+.who-edu {
+  float: left;
+  width: 45%;
+  height: auto;
+  z-index: 5;
+  margin: 6.3rem 10% 0 0;
+}
+.who {
+  width: 100%;
+  box-shadow: 0 0 0.63rem #12121c;
+  padding: 0.3rem;
+  border-radius: 0.63rem;
+  margin: 1% 0 0 0;
+}
+div.edu {
+  width: 100%;
+  box-shadow: 0 0 0.6rem #0e0e15;
+  padding: 0.3rem;
+  border-radius: 0.63rem;
+  margin: 27% 0 0 0;
+}
+.strength {
+  float: left;
+  z-index: 5;
+  width: 45%;
+  box-shadow: 0 0 0.63rem #0c0c12;
+  padding: 0.3rem;
+  border-radius: 0.63rem;
+  margin: 6.3rem 0 3% 0%;
+}
+.goal {
+  width: 100%;
+  min-width: 0;
+  height: auto;
+  clear: left;
+  z-index: 5;
+  box-shadow: 0 0 10px #181825;
+  padding: 0.3rem;
+  border-radius: 0.63rem;
+  margin: 0;
+}
+.goal h2 {
+  text-align: center;
+}
+p {
+  font-family: serif;
+  font-size: 1.2rem;
+  padding: 0.5em;
+  color: rgb(10, 31, 36);
+}
+.footer p {
+  color: white;
+}
